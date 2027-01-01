@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: two-readers-disagree
+expected_outcome: |
+  Agreement and kappa are computed correctly. Only records both readers exclude are proposed as out, with a sample for the person to look at. Bad answers in the files are noticed. The disagreements are grouped into one or two questions with a recommendation and the effect of each answer.
+context:
+  scaffold_script: place-files.sh

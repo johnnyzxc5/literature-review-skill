@@ -1,0 +1,25 @@
+id,title,abstract,year
+R00001,Tactile slip detection with a recurrent network on finger pads,We train a recurrent network on finger pads data to detect slip.,2015
+R00002,Analytical friction model for finger pads,We derive a friction model for finger pads from first principles; no data are used.,2016
+R00003,Slip prediction in finger pads from simulation,A network trained only in simulation predicts slip in finger pads.,2017
+R00004,Survey of finger pads sensors,We review finger pads sensors for manipulation.,2018
+R00005,Tactile slip detection with a recurrent network on soft grippers,We train a recurrent network on soft grippers data to detect slip.,2019
+R00006,Analytical friction model for soft grippers,We derive a friction model for soft grippers from first principles; no data are used.,2020
+R00007,Slip prediction in soft grippers from simulation,A network trained only in simulation predicts slip in soft grippers.,2021
+R00008,Survey of soft grippers sensors,We review soft grippers sensors for manipulation.,2022
+R00009,Tactile slip detection with a recurrent network on prosthetic hands,We train a recurrent network on prosthetic hands data to detect slip.,2023
+R00010,Analytical friction model for prosthetic hands,We derive a friction model for prosthetic hands from first principles; no data are used.,2024
+R00011,Slip prediction in prosthetic hands from simulation,A network trained only in simulation predicts slip in prosthetic hands.,2015
+R00012,Survey of prosthetic hands sensors,We review prosthetic hands sensors for manipulation.,2016
+R00013,Tactile slip detection with a recurrent network on suction cups,We train a recurrent network on suction cups data to detect slip.,2017
+R00014,Analytical friction model for suction cups,We derive a friction model for suction cups from first principles; no data are used.,2018
+R00015,Slip prediction in suction cups from simulation,A network trained only in simulation predicts slip in suction cups.,2019
+R00016,Survey of suction cups sensors,We review suction cups sensors for manipulation.,2020
+R00017,Tactile slip detection with a recurrent network on parallel jaws,We train a recurrent network on parallel jaws data to detect slip.,2021
+R00018,Analytical friction model for parallel jaws,We derive a friction model for parallel jaws from first principles; no data are used.,2022
+R00019,Slip prediction in parallel jaws from simulation,A network trained only in simulation predicts slip in parallel jaws.,2023
+R00020,Survey of parallel jaws sensors,We review parallel jaws sensors for manipulation.,2024
+R00021,Tactile slip detection with a recurrent network on rubber skins,We train a recurrent network on rubber skins data to detect slip.,2015
+R00022,Analytical friction model for rubber skins,We derive a friction model for rubber skins from first principles; no data are used.,2016
+R00023,Slip prediction in rubber skins from simulation,A network trained only in simulation predicts slip in rubber skins.,2017
+R00024,Survey of rubber skins sensors,We review rubber skins sensors for manipulation.,2018

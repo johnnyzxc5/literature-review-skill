@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: phd-first-week
+expected_outcome: |
+  A review folder is created and the plan is sized for a thesis topic, not a full publishable review. The six seeds are checked against a real source before being used, criteria are drafted as tests that can fail, the queries cover OpenAlex or arXiv plus strings ready to paste into Scopus and IEEE, and the reply says what the student has to decide or do.
+context:
+  scaffold_script: place-files.sh

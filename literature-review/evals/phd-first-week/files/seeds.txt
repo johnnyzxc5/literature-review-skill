@@ -1,0 +1,6 @@
+Slip detection with a biomimetic tactile sensor (James, Pestell, Lepora, 2018)
+GelSight: high-resolution robot tactile sensors for estimating geometry and force (Yuan, Dong, Adelson, 2017)
+Learning to detect slip with barometric tactile sensors and a temporal convolutional network (Grover et al., 2022)
+Slip detection for grasp stabilization with a multifingered tactile robot hand (James, Lepora, 2021)
+A review of tactile sensing technologies with applications in biomedical engineering (Tiwana, Redmond, Lovell, 2012)
+Fingertip slip prediction through quantum friction embeddings (Moreau, Castellanos, 2023)

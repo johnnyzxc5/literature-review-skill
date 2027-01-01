@@ -1,0 +1,12 @@
+# Local notes and test results stay on the computer
+historia/
+*-workspace/
+# Never share papers or keys
+*.pdf
+.env
+*.key
+*api_key*
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
